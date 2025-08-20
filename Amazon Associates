@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Affiliate Hub</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; color: #333; }
+    header { background: #4CAF50; color: #fff; padding: 40px 20px; text-align: center; }
+    header img { max-width: 100px; margin-bottom: 10px; }
+    section { padding: 20px; }
+    .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+    .product { border: 1px solid #ddd; padding: 15px; border-radius: 8px; }
+    .product a { text-decoration: none; color: #4CAF50; font-weight: bold; }
+    footer { background: #f4f4f4; text-align: center; padding: 10px; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="logo.png" alt="Affiliate Logo">
+    <h1>Your Brand Name</h1>
+    <p><em>Affiliate Growth, Simplified.</em></p>
+  </header>
+
+  <section>
+    <h2>Welcome</h2>
+    <p>Explore top affiliate products in Health, Tech, Finance, and more. Honest reviews and best deals, all in one place.</p>
+  </section>
+
+  <section>
+    <h2>Featured Picks</h2>
+    <div class="products">
+      <div class="product">
+        <h3>Product 1</h3>
+        <p>Short description of product.</p>
+        <a href="YOUR_AFFILIATE_LINK_HERE" target="_blank">Get it here →</a>
+      </div>
+      <!-- Copy this block to add more products -->
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Your Brand Name. Links may earn commission at no extra cost to you.</p>
+  </footer>
+
+</body>
+</html>
